@@ -1,0 +1,29 @@
+# Production environment configuration
+# IMPORTANT: Sensitive values should come from environment variables
+
+# Database
+database:
+  url: <%= ENV.fetch('DATABASE_URL', nil) %>
+  pool: <%= ENV.fetch('DB_POOL', 10) %>
+
+# Security - strong settings for production
+security:
+  bcrypt_cost: 12
+  session_secret: <%= ENV.fetch('SESSION_SECRET') %>
+
+# Uploads - use S3 or similar in production
+uploads:
+  storage: <%= ENV.fetch('UPLOADS_STORAGE', 'filesystem') %>
+  path: <%= ENV.fetch('UPLOADS_PATH', 'uploads') %>
+  # S3 configuration (if storage is 's3')
+  s3:
+    bucket: <%= ENV.fetch('S3_BUCKET', nil) %>
+    region: <%= ENV.fetch('S3_REGION', 'eu-central-1') %>
+    access_key_id: <%= ENV.fetch('S3_ACCESS_KEY_ID', nil) %>
+    secret_access_key: <%= ENV.fetch('S3_SECRET_ACCESS_KEY', nil) %>
+
+# Debug settings
+debug:
+  verbose_logging: false
+  show_errors: false
+

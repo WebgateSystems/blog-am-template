@@ -1,0 +1,133 @@
+en:
+  site:
+    name: "Ayder Muzhdabaiev"
+    tagline: "Journalist"
+    description: "Personal blog of Ayder Muzhdabaiev - journalist, human rights defender"
+
+  navigation:
+    home: "Home"
+    about: "About"
+    videos: "Videos"
+    articles: "Articles"
+    photos: "Photos"
+    search: "Search"
+    contact: "Contact"
+
+  content:
+    back: "BACK"
+    top_video: "TOP video"
+    top_article: "TOP article"
+    top_photo: "TOP photo"
+    latest_video: "Latest video"
+    latest_articles: "Latest articles"
+    latest_photos: "Latest photos"
+    all_videos: "All videos"
+    all_articles: "All articles"
+    all_photos: "All photos"
+    more_videos: "more videos"
+    more_articles: "more articles"
+    more_photos: "more photos"
+    read_more: "Read more"
+    watch: "Watch"
+    view: "View"
+    published_on: "Published on"
+    by_author: "by"
+    comments: "Comments"
+    share: "Share"
+    tags: "Tags"
+    categories: "Categories"
+    related: "Related"
+    no_results: "No results found"
+    all: "All"
+    tag: "Tag"
+    materials: "materials"
+    back_to_articles: "back to articles"
+    back_to_videos: "back to videos"
+    back_to_photos: "back to photos"
+    blog_ayder: "Ayder Muzhdabaiev's Blog"
+
+  newsletter:
+    title: "Newsletter"
+    email_placeholder: "Enter your email address"
+    send: "Send"
+
+  contact:
+    title: "Contact me"
+    message_placeholder: "Write your message here..."
+    name_placeholder: "Write your full name here..."
+    email_placeholder: "Write your email here..."
+    send: "Send your message"
+
+  comments:
+    title: "comments"
+    views: "views"
+    leave_comment: "Leave a comment"
+    your_name: "Your name"
+    your_email: "Your email"
+    your_comment: "Your comment"
+    submit: "Submit"
+    reply: "Reply"
+    pending: "Your comment is awaiting moderation"
+    added_by: "added by"
+    login_to_comment: "Log in or register to leave your comment"
+    write_here: "Write here..."
+    post_reply: "Post reply"
+
+  search:
+    title: "Search"
+    placeholder: "Search..."
+    results_for: "Results for"
+    no_results: "No results found for"
+    try_different: "Try different keywords"
+    enter_query: "Enter search query to find articles, videos and photos"
+
+  filters:
+    year: "Year"
+    tags: "Tags"
+    type: "Type"
+    apply: "Apply"
+    apply_short: "Apply"
+    remove: "Remove"
+    remove_all: "Remove filters"
+    cancel: "Cancel filters"
+
+  pagination:
+    previous: "Previous"
+    next: "Next"
+    page: "Page"
+    of: "of"
+
+  errors:
+    not_found: "Page not found"
+    server_error: "Something went wrong"
+    back_home: "Back to home"
+
+  footer:
+    copyright: "All rights reserved"
+    terms: "Terms of Use"
+    privacy: "Privacy Policy"
+    follow_me: "Follow me"
+    contact_me: "Contact me"
+    write_me: "Write me"
+    menu: "Menu"
+    information: "Information"
+    friends: "My friends"
+    up: "Up"
+
+  admin:
+    dashboard: "Dashboard"
+    posts: "Posts"
+    videos: "Videos"
+    photos: "Photos"
+    comments: "Comments"
+    users: "Users"
+    settings: "Settings"
+    themes: "Themes"
+    new: "New"
+    edit: "Edit"
+    delete: "Delete"
+    publish: "Publish"
+    unpublish: "Unpublish"
+    save: "Save"
+    cancel: "Cancel"
+

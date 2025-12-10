@@ -1,0 +1,41 @@
+# Development environment configuration
+# Copy this file to development.yml and adjust settings as needed
+#
+# cp config/settings/development.yml.example config/settings/development.yml
+
+# Database
+database:
+  url: "postgres://localhost/blog_am_development"
+  # Alternative explicit config:
+  # host: localhost
+  # port: 5432
+  # database: blog_am_development
+  # username: your_username
+  # password: your_password
+
+# Security - weaker for development speed
+security:
+  bcrypt_cost: 4
+  session_secret: "development-secret-key-not-for-production-use-only-for-local-dev"
+
+# Uploads - local filesystem
+uploads:
+  storage: "filesystem"
+  path: "uploads"
+
+# Elasticsearch
+elasticsearch:
+  host: "http://localhost:9200"
+  index_prefix: "blog_am_dev"
+  log: true
+
+# Debug settings
+debug:
+  verbose_logging: true
+  show_errors: true
+
+# Server
+server:
+  port: 2300
+  host: "localhost"
+

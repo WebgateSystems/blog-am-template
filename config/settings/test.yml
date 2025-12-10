@@ -1,0 +1,27 @@
+# Test environment configuration
+
+# Database - separate test database
+database:
+  url: "postgres://localhost/blog_am_test"
+  # Alternative explicit config:
+  # host: localhost
+  # port: 5432
+  # database: blog_am_test
+  # username: <%= ENV.fetch('DB_USERNAME', ENV['USER']) %>
+  # password: <%= ENV.fetch('DB_PASSWORD', '') %>
+
+# Security - minimal for fast tests
+security:
+  bcrypt_cost: 1
+  session_secret: "test-secret-key-for-testing-only"
+
+# Uploads - use memory or temp directory
+uploads:
+  storage: "memory"
+  path: "tmp/test_uploads"
+
+# Debug settings
+debug:
+  verbose_logging: false
+  show_errors: true
+

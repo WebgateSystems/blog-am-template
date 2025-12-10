@@ -1,0 +1,133 @@
+ru:
+  site:
+    name: "Айдер Муждабаев"
+    tagline: "Журналист"
+    description: "Личный блог Айдера Муждабаева - журналиста, правозащитника"
+
+  navigation:
+    home: "Главная"
+    about: "Обо мне"
+    videos: "Видео"
+    articles: "Статьи"
+    photos: "Фото"
+    search: "Поиск"
+    contact: "Контакты"
+
+  content:
+    back: "НАЗАД"
+    top_video: "TOP видео"
+    top_article: "TOP статья"
+    top_photo: "TOP фото"
+    latest_video: "Последнее видео"
+    latest_articles: "Последние статьи"
+    latest_photos: "Последние фото"
+    all_videos: "Все видео"
+    all_articles: "Все статьи"
+    all_photos: "Все фото"
+    more_videos: "больше видео"
+    more_articles: "больше статей"
+    more_photos: "больше фото"
+    read_more: "Читать далее"
+    watch: "Смотреть"
+    view: "Просмотреть"
+    published_on: "Опубликовано"
+    by_author: "автор"
+    comments: "Комментарии"
+    share: "Поделиться"
+    tags: "Теги"
+    categories: "Категории"
+    related: "Похожее"
+    no_results: "Ничего не найдено"
+    all: "Всё"
+    tag: "Тег"
+    materials: "материалов"
+    back_to_articles: "вернуться к статьям"
+    back_to_videos: "вернуться к видео"
+    back_to_photos: "вернуться к фото"
+    blog_ayder: "Блог Айдера Муждабаева"
+
+  newsletter:
+    title: "Новостная рассылка"
+    email_placeholder: "Введите адрес вашей электронной почты"
+    send: "Отправить"
+
+  contact:
+    title: "Связаться со мной"
+    message_placeholder: "Напишите ваше сообщение здесь..."
+    name_placeholder: "Напишите здесь ваше полное имя..."
+    email_placeholder: "Напишите здесь ваш email..."
+    send: "Отправить сообщение"
+
+  comments:
+    title: "комментариев"
+    views: "просмотров"
+    leave_comment: "Оставить комментарий"
+    your_name: "Ваше имя"
+    your_email: "Ваш email"
+    your_comment: "Ваш комментарий"
+    submit: "Отправить"
+    reply: "Ответить"
+    pending: "Ваш комментарий ожидает модерации"
+    added_by: "добавил"
+    login_to_comment: "Войдите или зарегистрируйтесь, чтобы оставить комментарий"
+    write_here: "Пишите здесь..."
+    post_reply: "Отправить ответ"
+
+  search:
+    title: "Поиск"
+    placeholder: "Искать..."
+    results_for: "Результаты поиска"
+    no_results: "Ничего не найдено по запросу"
+    try_different: "Попробуйте другие ключевые слова"
+    enter_query: "Введите запрос, чтобы найти статьи, видео и фото"
+
+  filters:
+    year: "Год"
+    tags: "Теги"
+    type: "Тип"
+    apply: "Применить"
+    apply_short: "Применить"
+    remove: "Удалить"
+    remove_all: "Удалить фильтры"
+    cancel: "Отменить фильтры"
+
+  pagination:
+    previous: "Предыдущая"
+    next: "Следующая"
+    page: "Страница"
+    of: "из"
+
+  errors:
+    not_found: "Страница не найдена"
+    server_error: "Что-то пошло не так"
+    back_home: "На главную"
+
+  footer:
+    copyright: "Все права защищены"
+    terms: "Условия использования"
+    privacy: "Политика конфиденциальности"
+    follow_me: "Следи за мной"
+    contact_me: "Связаться со мной"
+    write_me: "Напиши мне"
+    menu: "Меню"
+    information: "Информация"
+    friends: "Мои друзья"
+    up: "Наверх"
+
+  admin:
+    dashboard: "Панель управления"
+    posts: "Статьи"
+    videos: "Видео"
+    photos: "Фото"
+    comments: "Комментарии"
+    users: "Пользователи"
+    settings: "Настройки"
+    themes: "Темы"
+    new: "Новый"
+    edit: "Редактировать"
+    delete: "Удалить"
+    publish: "Опубликовать"
+    unpublish: "Снять с публикации"
+    save: "Сохранить"
+    cancel: "Отмена"
+
